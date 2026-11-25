@@ -770,19 +770,19 @@ a.day:not([aria-current="date"]):hover {
   text-align: left;
 }
 .report-table__date {
-  width: 10.602094%;
+  width: 9.7%;
 }
 .report-table__action {
-  width: 22%;
+  width: 24.25%;
 }
 .report-table__period {
-  width: 18.324607%;
+  width: 18.61%;
 }
 .report-table__category {
-  width: 21.073298%;
+  width: 15.6%;
 }
 .report-table__audience {
-  width: 28%;
+  width: 31.84%;
 }
 .table-view th {
   height: 51px;
@@ -821,7 +821,6 @@ a.day:not([aria-current="date"]):hover {
 }
 .table-view .table-action {
   font-weight: 500;
-  padding-right: 56px;
 }
 .table-date {
   display: flex;
